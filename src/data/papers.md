@@ -1,6 +1,6 @@
 # Technical Papers worth reading
 
-Technical discussions where a group of folks sit down and talk about interesting technical papers is probably one of the best ways to build a robust learning community. One of the first steps to do that is identifying some papers worth chatting about that can create lively discussion. Most of the suggestions below have come via the excellent list from [Will Larson](https://lethain.com/about/) the author of [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186)
+A group of folks that sit down and talk about interesting technical papers is one of the best ways to build a robust learning community. Doing that starts with finding papers that spark lively discussion. Most of the suggestions below have come via the excellent list from [Will Larson](https://lethain.com/about/) the author of [An Elegant Puzzle](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186)
 
 
 ## The must reads
