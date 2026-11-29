@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarCalc grows up — a new home, more cars and a fresh look — Nigel</title>
+  <meta name="description" content="CarCalc has moved to carcalc.fyi, with a new logo, a tighter and more professional design, nearly twice as many cars and updated calculations, because it turned out a lot more people than Brad wanted it." />
+
+  <!-- Typography: General Sans + Gambetta (free, via Fontshare CDN) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link
+    href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&f[]=gambetta@400,500,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <!-- ───────────────────────── Icon rail navigation ─────────────────────────
+       Vertical pill pinned to the left on desktop; horizontal pill pinned to
+       the top on mobile. Active page is highlighted by main.js (path-based).
+  -->
+  <nav class="rail" aria-label="Primary">
+    <ul>
+      <li>
+        <a href="../../" data-nav="home" data-label="About" aria-label="About">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="../../blog/" data-label="Blog" aria-label="Blog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 17a2 2 0 0 0-2-2H8l-4 4V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="../../projects/" data-label="Projects" aria-label="Projects">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="../../books/" data-label="Books" aria-label="Books I like">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h7a3 3 0 0 1 3 3v13a2.5 2.5 0 0 0-2.5-2.5H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2.5 2.5 0 0 1 2.5-2.5H22z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="../../papers/" data-label="Papers" aria-label="Papers I've read">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h8"/><path d="M8 9h2"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="../../talks/" data-label="Talks" aria-label="Past talks and presentations">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="../../contact/" data-label="Contact" aria-label="Contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.1"/></svg>
+        </a>
+      </li>
+      <!-- Theme toggle: default follows the OS; click to override to light. -->
+      <li class="rail-toggle">
+        <button class="theme-toggle" type="button" data-label="Theme" aria-label="Toggle light theme">
+          <svg class="icon-auto" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <article class="section post">
+      <p class="eyebrow"><a class="back" href="../../blog/">← Blog</a></p>
+      <h1>CarCalc grows up — a new home, more cars and a fresh look<span class="period">.</span></h1>
+      <time class="post-date">November 29, 2026</time>
+      <img class="post-thumb" src="../../posts/car-calc-november.jpg" alt="CarCalc grows up — a new home, more cars and a fresh look" loading="lazy" />
+      <div class="post-body">
+<p>When I first wrote about <a href="../car-calc/">CarCalc</a>, it was really a website for
+one person. Brad, one of the dads from football, wanted to know how much electric
+car he could afford without handing his email to a dozen dealer sites, and the
+whole thing was shaped around that conversation.</p>
+<p>Then people started using it. Friends passed it on, strangers sent me questions
+about novated leases, and a few asked for cars that weren&#39;t in the list yet. A
+side project for one dad had quietly turned into something other people were
+relying on to make a fairly big decision. So in November I gave it the attention
+that deserves.</p>
+<h2>A new home: carcalc.fyi</h2>
+<p>First, it&#39;s moved. CarCalc now lives at <strong><a href="https://carcalc.fyi">carcalc.fyi</a></strong>,
+its own address rather than a corner of my domain. The links on this site all
+point there now, and comparison links still work the same way, cars in the URL,
+nothing about you.</p>
+<h2>A tighter, more professional look</h2>
+<p>The old design did the job, but it looked like what it was: a weekend project.
+The new one has a proper <strong>logo</strong> and a cleaner layout that&#39;s built to be read
+at a glance.</p>
+<figure class="post-figure">
+  <img src="../../posts/car-calc-november-desktop.jpg" alt="CarCalc on desktop: your numbers on the left, and on the right a monthly budget slider, the headline 'Novated lease reaches the most car', and a lease, loan and cash comparison with a chart" width="1440" height="900" loading="lazy" />
+  <figcaption>On desktop, your numbers sit on the left and the answer sits on the right.</figcaption>
+</figure><p>A few things I&#39;m particularly happy with:</p>
+<ul>
+<li><strong>Three clear sections.</strong> <em>Find a car</em>, <em>All cars</em> and <em>Compare</em> sit across the
+top, with <em>How it works</em> a click away, so it&#39;s obvious where everything is.</li>
+<li><strong>One colour per way of paying.</strong> Novated lease, car loan and cash each keep
+the same colour everywhere on the site, in the cards, the chart and the
+comparison table, so you can follow a funding option without reading labels.</li>
+<li><strong>The answer first.</strong> The headline tells you which way of paying reaches the
+most car, and how far, before you get into any detail. Everything optional is
+folded away until you want it.</li>
+</ul>
+<p>It&#39;s also been rebuilt properly for phones, which is where most people actually
+use it. Your inputs collapse into a single line (salary, term and kilometres,
+with an <em>Edit</em> button), and the three sections move to a tab bar at the bottom
+of the screen, where your thumb already is.</p>
+<figure class="post-figure post-figure--phones">
+  <img src="../../posts/car-calc-november-mobile.jpg" alt="CarCalc on a phone, showing your numbers as one line with an Edit button, the headline result, and a tab bar for Find a car, All cars and Compare" width="585" height="996" loading="lazy" />
+  <img src="../../posts/car-calc-november-mobile-compare.jpg" alt="The Compare tab on a phone, with the Kia EV5, BYD Sealion 7 and Leapmotor C10 picked and their novated lease cost per month" width="585" height="996" loading="lazy" />
+  <figcaption>On a phone: the headline answer, and three cars compared.</figcaption>
+</figure><h2>More cars</h2>
+<p>The dataset has nearly doubled. In July it covered 35 brands, 87 models and 216
+variants. It&#39;s now <strong>46 brands, 166 models and 382 variants</strong>, all priced for
+Victorian buyers and refreshed in November. Each car links to the reviews and
+spec sheets its numbers came from, so you can check the working, and the
+<em>All cars</em> tab lets you browse the whole list rather than only the five picks
+around your budget.</p>
+<h2>Updated calculations</h2>
+<p>The numbers underneath have had a going-over too. The Reserve Bank has lifted
+the cash rate since mid-year (it&#39;s 4.85% after the 4 November decision), so the
+<strong>default finance rates</strong> have moved with it:</p>
+<ul>
+<li>the <strong>novated lease</strong> finance rate is now <strong>8.0%</strong>, up from the 6.5–7.5%
+that competitive quotes were sitting at in the middle of the year;</li>
+<li>the <strong>car loan</strong> rate is <strong>6.75%</strong>, a mid-market secured green-car rate for
+November (the best advertised is a little under 6%, if you can get it); and</li>
+<li>the <strong>return on savings</strong> used to weigh up paying cash is now <strong>5%</strong>, in line
+with what high-interest accounts are paying.</li>
+</ul>
+<p><strong>Victorian rego</strong> is updated too. The 2026–27 metro registration, including
+the TAC charge, is <strong>$958.80</strong>, and the zero-emissions discount ended on
+1 January 2026, so EVs now pay the full amount. Electricity is on the 2026–27
+Victorian Default Offer at 27c/kWh, and petrol (only used for plug-in hybrids)
+is at November prices.</p>
+<p>As before, every one of these is shown with its source and is editable, because
+your real quote will differ.</p>
+<p>The <strong>Compare</strong> tab also does more than line up specs now: it costs each car you
+pick under a novated lease, a loan and cash using the numbers you entered on
+<em>Find a car</em>, and marks the cheapest.</p>
+<figure class="post-figure">
+  <img src="../../posts/car-calc-november-compare.jpg" alt="The Compare tab on desktop: Kia EV5, BYD Sealion 7 and Leapmotor C10 side by side, with monthly lease and loan costs, cash price and a photo of each car" width="1440" height="900" loading="lazy" />
+  <figcaption>Compare now shows what each car costs you, not just what it is.</figcaption>
+</figure><p>A shared comparison link still carries only the cars, never your income. Here&#39;s
+<a href="https://carcalc.fyi/?tab=compare&amp;compare=kia-ev5-air-long-range%2Cbyd-sealion-7-premium%2Cleapmotor-c10-design-lr">Kia EV5 vs BYD Sealion 7 vs Leapmotor C10</a>
+again. Whoever opens it sees example figures until they put in their own.</p>
+<h2>Same principles</h2>
+<p>What hasn&#39;t changed is the part that made it worth building. It still never asks
+for your email, nothing in it calls a model, and every number is worked out on
+your own device, the same answer for the same inputs every time.</p>
+<p>Have a play at <a href="https://carcalc.fyi">carcalc.fyi</a>, and if a car you&#39;re looking at
+is missing, let me know. As always, it&#39;s general information only, not personal
+financial or tax advice: check any real decision against a real quote.</p>
+
+      </div>
+    </article>
+    <footer class="footer">
+      <p>© <span id="year"></span> Nigel Fernandes · Built in Melbourne.</p>
+    </footer>
+  </main>
+
+  <script src="../../main.js" defer></script>
+</body>
+</html>
