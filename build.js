@@ -170,7 +170,7 @@ const projects = [
     live: "https://whichschool.fyi",
     repo: "https://github.com/nigelfds/high-school-select",
     thumb: "whichschool.jpg",
-    tags: "SvelteKit · Cloudflare Pages + D1 · MapLibre · OSRM · G-NAF · Claude Code workflows",
+    tags: "SvelteKit · Cloudflare Pages + D1 · MapLibre · OSRM · G-NAF",
     summary: "A phone-first site that ranks Melbourne high schools against what your family cares about.",
     body: `Our daughter starts high school in 2029, and my wife and I quickly found
               ourselves in a mess of browser tabs: fees on one school's site, zones in a
@@ -183,10 +183,9 @@ const projects = [
               reasons why each school fits or falls short, a map, a page per school with
               true yearly cost, travel times and VCE trends, and a side-by-side compare. It
               ranks rather than filters, so a near miss still shows up with its reason. The
-              school research is done ahead of time by a Claude Code workflow that sends one
-              agent per school to read official data and annual reports, which is how it grew
-              from one council to 224 schools across Melbourne in a few days. There are no
-              accounts: your answers live in the link.`,
+              research is done ahead of time: we gathered the data for 224 Melbourne schools
+              from official sources, school websites, and the forums and reviews parents
+              write online. There are no accounts: your answers live in the link.`,
   },
   {
     id: "car-calc",

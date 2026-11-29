@@ -72,12 +72,10 @@ shortlist as a link.
   roads with an allowance for school-run traffic, public transport from open
   timetable data arriving by 8:40 am, and government schools are checked
   against the official Year 7 zone for your address.
-- **The research is done ahead of time, by agents.** Nothing is scraped while
-  you use the site. A Claude Code workflow starts one research agent per
-  school, which reads official data, annual reports and the school's own
-  website, then writes a sourced record with evidence for each priority. Low
-  confidence tags go on a short list for a person to check. That's how it went
-  from one council to 224 schools across Melbourne in a few days.
+- **The research is done ahead of time.** Nothing is looked up while you use
+  the site. We researched and gathered the data for every school in advance,
+  from official sources, the schools' own websites, and the forums and reviews
+  parents write online, so 224 schools across Melbourne are ready to compare.
 - **No accounts, nothing about you stored.** Your answers live in the link,
   and the shortlist is recomputed from current data whenever it's opened. Even
   the address search runs on our own copy of the government's open address
