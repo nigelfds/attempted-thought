@@ -146,7 +146,7 @@ const projects = [
     id: "car-calc",
     title: "CarCalc",
     date: "2026-07-26",
-    live: "https://carcalc.nig.fm",
+    live: "https://carcalc.fyi",
     repo: "https://github.com/nigelfds/car-calc",
     thumb: "car-calc.jpg",
     tags: "Node · Express · Vanilla JS · Australian tax/FBT modelling · Heroku",

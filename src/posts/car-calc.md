@@ -14,7 +14,7 @@ that *how you pay* — a novated lease, a car loan, or cash — changes how much
 you can afford as much as the sticker price does.
 
 It seemed like a fun problem to take on. So Claude and I built
-[CarCalc](https://carcalc.nig.fm) — a calculator that handles the funding side
+[CarCalc](https://carcalc.fyi) — a calculator that handles the funding side
 and the car-selection side in one place, and never asks who you are.
 
 ## What it works out
@@ -68,7 +68,7 @@ code runs in the browser and in the test runner, unchanged.
 
 ## Try it
 
-It's live at [carcalc.nig.fm](https://carcalc.nig.fm) — Melbourne-focused for now,
+It's live at [carcalc.fyi](https://carcalc.fyi) — Melbourne-focused for now,
 and free. Punch in your numbers and see what comes out. And the usual, important
 caveat: it's general information only, built from published rates and your inputs,
 not personal financial or tax advice — check any real decision against a real
