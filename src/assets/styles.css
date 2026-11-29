@@ -1056,3 +1056,35 @@ a {
     transition: none !important;
   }
 }
+
+/* Screenshots inside a post. `--phones` puts two phone shots side by side. */
+.post-figure {
+  margin: 2rem 0;
+}
+
+.post-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--hairline);
+}
+
+.post-figure--phones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 220px));
+  justify-content: center;
+  gap: 1rem;
+}
+
+.post-figure--phones img {
+  border-radius: 16px;
+}
+
+.post-figure figcaption {
+  grid-column: 1 / -1;
+  margin-top: 0.6rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+  text-align: center;
+}

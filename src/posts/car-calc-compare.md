@@ -48,7 +48,7 @@ The rows are grouped the way you'd actually weigh a car up:
 
 The comparison lives in the URL, so any three-car match-up is a link you can send
 someone. Here's
-[Kia EV5 vs BYD Sealion 7 vs Leapmotor C10](https://carcalc.nig.fm/?tab=compare&compare=kia-ev5-air-long-range%2Cbyd-sealion-7-premium%2Cleapmotor-c10-design-lr)
+[Kia EV5 vs BYD Sealion 7 vs Leapmotor C10](https://carcalc.fyi/?tab=compare&compare=kia-ev5-air-long-range%2Cbyd-sealion-7-premium%2Cleapmotor-c10-design-lr)
 — open it and it loads with those three already picked.
 
 The dataset has grown a fair bit too, to **35 brands, 87 models and 216
@@ -56,5 +56,5 @@ variants**, now including PHEVs alongside the pure-electric cars. And it's all t
 same as before under the hood: everything is computed locally and
 deterministically, nothing calls a model, and it still never asks for your email.
 
-Have a play at [carcalc.nig.fm](https://carcalc.nig.fm) — and, as always, it's
+Have a play at [carcalc.fyi](https://carcalc.fyi) — and, as always, it's
 general information only, not financial advice.
