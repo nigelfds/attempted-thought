@@ -15,7 +15,7 @@ Nigel's personal website — a minimalist, multi-page static site.
 - **Color:** warm off-white, blue accent. Follows the OS light/dark setting with
   a toggle (top-right) to override to light.
 - **Hosting:** static files on **GitHub Pages** (`gh-pages` branch).
-- **Local dev:** an **Express** server (Node 20+) previews the built site.
+- **Local dev:** an **Express** server (Node 22+) previews the built site.
 
 ## How it works
 
@@ -44,7 +44,7 @@ the static site into `public/`, which is what GitHub Pages serves.
 ├── .githooks/pre-push     # builds + deploys to gh-pages on `git push`
 ├── public/                # BUILD OUTPUT (git-ignored) → published to gh-pages
 ├── package.json
-├── .nvmrc                 # pins Node 20 for `nvm use`
+├── .nvmrc                 # pins Node 22 for `nvm use`
 └── README.md
 ```
 
@@ -55,11 +55,11 @@ the static site into `public/`, which is what GitHub Pages serves.
 
 ## Getting started
 
-Requires **Node 20 or newer**. With [nvm](https://github.com/nvm-sh/nvm):
+Requires **Node 22 or newer**. With [nvm](https://github.com/nvm-sh/nvm):
 
 ```bash
-nvm install      # reads .nvmrc → installs Node 20 if needed
-nvm use          # switch the current shell to Node 20
+nvm install      # reads .nvmrc → installs Node 22 if needed
+nvm use          # switch the current shell to Node 22
 npm install
 npm start        # builds, then serves → http://localhost:3000
 ```
