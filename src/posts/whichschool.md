@@ -19,7 +19,7 @@ the more parents we talked to, at birthday parties, at sport, at pickup, the
 more obvious it was that we weren't the only ones trying to stitch it together.
 Lots of families wanted the same thing.
 
-So Claude and I built [WhichSchool](https://whichschool.fyi).
+And that's how [WhichSchool](https://whichschool.fyi) was born.
 
 ## What it does
 
