@@ -164,6 +164,30 @@ ${marked.parse(post.body)}
 // shown in the home feed; `body` is the full write-up on the projects page.
 const projects = [
   {
+    id: "whichschool",
+    title: "WhichSchool",
+    date: "2026-11-26",
+    live: "https://whichschool.fyi",
+    repo: "https://github.com/nigelfds/high-school-select",
+    thumb: "whichschool.jpg",
+    tags: "SvelteKit · Cloudflare Pages + D1 · MapLibre · OSRM · G-NAF",
+    summary: "A phone-first site that ranks Melbourne high schools against what your family cares about.",
+    body: `Our daughter starts high school in 2029, and my wife and I quickly found
+              ourselves in a mess of browser tabs: fees on one school's site, zones in a
+              government dataset, VCE results in a VCAA workbook, and no real idea how long
+              the drive would take at 8 am. The more parents we met at sport and at pickup,
+              the clearer it was that everyone was doing the same thing. So I built a site
+              that gathers it all in advance. You answer five quick questions (where you
+              live, your child, school type and budget, your ranked priorities, and practical
+              needs like public transport) and it gives you a ranked shortlist with plain
+              reasons why each school fits or falls short, a map, a page per school with
+              true yearly cost, travel times and VCE trends, and a side-by-side compare. It
+              ranks rather than filters, so a near miss still shows up with its reason. The
+              research is done ahead of time: we gathered the data for 224 Melbourne schools
+              from official sources, school websites, and the forums and reviews parents
+              write online. There are no accounts: your answers live in the link.`,
+  },
+  {
     id: "car-calc",
     title: "CarCalc",
     date: "2026-07-26",

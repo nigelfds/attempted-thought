@@ -1088,3 +1088,10 @@ a {
   color: var(--muted);
   text-align: center;
 }
+
+/* A single phone-sized image (e.g. a screen recording), centred at phone width. */
+.post-figure--phone img {
+  max-width: 320px;
+  margin: 0 auto;
+  border-radius: 16px;
+}
