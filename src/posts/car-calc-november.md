@@ -67,10 +67,29 @@ around your budget.
 
 ## Updated calculations
 
-The numbers underneath have had a going-over too. Prices and rates are updated
-to November 2026, and the **Compare** tab now does more than line up specs: it
-costs each car you pick under a novated lease, a loan and cash using the numbers
-you entered on *Find a car*, and marks the cheapest.
+The numbers underneath have had a going-over too. The Reserve Bank has lifted
+the cash rate since mid-year (it's 4.85% after the 4 November decision), so the
+**default finance rates** have moved with it:
+
+- the **novated lease** finance rate is now **8.0%**, up from the 6.5–7.5%
+  that competitive quotes were sitting at in the middle of the year;
+- the **car loan** rate is **6.75%**, a mid-market secured green-car rate for
+  November (the best advertised is a little under 6%, if you can get it); and
+- the **return on savings** used to weigh up paying cash is now **5%**, in line
+  with what high-interest accounts are paying.
+
+**Victorian rego** is updated too. The 2026–27 metro registration, including
+the TAC charge, is **$958.80**, and the zero-emissions discount ended on
+1 January 2026, so EVs now pay the full amount. Electricity is on the 2026–27
+Victorian Default Offer at 27c/kWh, and petrol (only used for plug-in hybrids)
+is at November prices.
+
+As before, every one of these is shown with its source and is editable, because
+your real quote will differ.
+
+The **Compare** tab also does more than line up specs now: it costs each car you
+pick under a novated lease, a loan and cash using the numbers you entered on
+*Find a car*, and marks the cheapest.
 
 <figure class="post-figure">
   <img src="{{rel}}posts/car-calc-november-compare.jpg" alt="The Compare tab on desktop: Kia EV5, BYD Sealion 7 and Leapmotor C10 side by side, with monthly lease and loan costs, cash price and a photo of each car" width="1440" height="900" loading="lazy" />
