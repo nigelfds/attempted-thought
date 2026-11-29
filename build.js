@@ -25,6 +25,10 @@ const root = fileURLToPath(new URL(".", import.meta.url));
 const SRC = join(root, "src");
 const OUT = join(root, "public");
 
+// Canonical origin of the live site. Used for canonical links, sitemap.xml and
+// robots.txt, which need absolute URLs (page links stay relative).
+const SITE_URL = "https://www.nigel.in";
+
 // Start from a clean output directory.
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
@@ -43,13 +47,27 @@ function frontmatter(text) {
   return { meta, body: m[2] };
 }
 
-/** Wrap page content in the shared layout. */
-function render({ title, description, content }) {
+const escapeAttr = (s) =>
+  s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+
+/**
+ * Wrap page content in the shared layout. `route` ("" for home, "blog/x" for a
+ * post) sets the canonical URL; pass `route: null` for pages that have none
+ * (the 404 page).
+ */
+function render({ title, description, content, route }) {
+  const canonical =
+    route == null
+      ? ""
+      : `\n  <link rel="canonical" href="${SITE_URL}/${route ? route + "/" : ""}" />`;
   return layout
-    .replaceAll("{{title}}", title || "Nigel")
-    .replaceAll("{{description}}", description || "")
+    .replaceAll("{{title}}", title || "Nigel Fernandes")
+    .replaceAll("{{description}}", escapeAttr(description || ""))
+    .replace("{{canonical}}", canonical)
     .replace("{{content}}", () => content); // fn form: avoid `$` being treated specially
 }
+
+const sitemap = []; // { route, lastmod? } for every indexable page, filled by writePage
 
 /**
  * Write `html` to public/<route>/index.html (route "" → public/index.html).
@@ -57,7 +75,8 @@ function render({ title, description, content }) {
  * page's depth ("./", "../", "../../"), so all links/assets are relative and
  * work at any mount point (project subpath or custom-domain root).
  */
-function writePage(route, html) {
+function writePage(route, html, lastmod) {
+  sitemap.push({ route, lastmod });
   const depth = route ? route.split("/").length : 0;
   const rel = depth === 0 ? "./" : "../".repeat(depth);
   const out = html.replaceAll("{{rel}}", rel);
@@ -130,10 +149,12 @@ ${marked.parse(post.body)}
   writePage(
     `blog/${post.slug}`,
     render({
-      title: `${post.meta.title} — Nigel`,
+      title: `${post.meta.title} — Nigel Fernandes`,
       description: post.meta.summary || "",
       content: article,
-    })
+      route: `blog/${post.slug}`,
+    }),
+    post.meta.date
   );
 }
 
@@ -575,11 +596,56 @@ for (const file of readdirSync(pagesDir).filter((f) => f.endsWith(".html"))) {
     .replaceAll("{{papers}}", papers)
     .replaceAll("{{books}}", books)
     .replaceAll("{{talks}}", talks);
+  const route = routeFor(name);
   writePage(
-    routeFor(name),
-    render({ title: meta.title, description: meta.description, content })
+    route,
+    render({ title: meta.title, description: meta.description, content, route }),
+    // Home and the blog index change whenever a post is added.
+    route === "" || route === "blog" ? posts[0]?.meta.date : undefined
   );
 }
+
+// ── 4b. 404 page ────────────────────────────────────────────────────────────
+// GitHub Pages serves /404.html (with a 404 status) for any missing URL, at any
+// depth, so links and assets must be root-absolute rather than relative.
+writeFileSync(
+  join(OUT, "404.html"),
+  render({
+    title: "Page not found — Nigel Fernandes",
+    description: "This page doesn't exist on Nigel Fernandes's site.",
+    route: null,
+    content: `
+    <section class="section section--page">
+      <h1>Page not found<span class="period">.</span></h1>
+      <p class="section-note">There's nothing at this address. It may have moved, or the link may be mistyped.</p>
+      <p class="inline-links">
+        <a href="{{rel}}">Home</a>
+        <a href="{{rel}}blog/">Blog</a>
+        <a href="{{rel}}projects/">Projects</a>
+      </p>
+    </section>`,
+  }).replaceAll("{{rel}}", "/")
+);
+
+// ── 4c. sitemap.xml + robots.txt ────────────────────────────────────────────
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemap
+  .sort((a, b) => a.route.localeCompare(b.route))
+  .map(
+    ({ route, lastmod }) =>
+      `  <url><loc>${SITE_URL}/${route ? route + "/" : ""}</loc>${
+        lastmod ? `<lastmod>${lastmod}</lastmod>` : ""
+      }</url>`
+  )
+  .join("\n")}
+</urlset>
+`;
+writeFileSync(join(OUT, "sitemap.xml"), sitemapXml);
+writeFileSync(
+  join(OUT, "robots.txt"),
+  `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`
+);
 
 // ── 5. Copy assets (recursively, so covers/ ships too) ──────────────────────
 cpSync(join(SRC, "assets"), OUT, { recursive: true });
@@ -591,5 +657,5 @@ cpSync(join(SRC, "assets"), OUT, { recursive: true });
 writeFileSync(join(OUT, "CNAME"), "www.nigel.in\n");
 
 console.log(
-  `✓ Built ${readdirSync(pagesDir).length} pages and ${posts.length} posts → public/`
+  `✓ Built ${readdirSync(pagesDir).length} pages, ${posts.length} posts, 404, sitemap (${sitemap.length} URLs) → public/`
 );
